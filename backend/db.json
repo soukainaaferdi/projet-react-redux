@@ -1,18 +1,6 @@
 {
   "tickets": [
     {
-      "id": "4",
-      "titre": "Facture client incorrecte",
-      "description": "Le montant affiché sur la facture ne correspond pas au service facturé.",
-      "categorie": "Facturation",
-      "priorite": "Basse",
-      "statut": "En cours",
-      "nomClient": "abkour",
-      "email": "clientd@email.com",
-      "dateCreation": "2025-12-08T11:45:00.000Z",
-      "dateResolution": "2025-12-18T13:00:56.882Z"
-    },
-    {
       "id": "f9d3",
       "nomClient": "cline",
       "email": "cline@gmail.com",
